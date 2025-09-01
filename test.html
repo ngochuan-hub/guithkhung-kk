@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chữ nhấp nháy bảy màu</title>
+  <style>
+    .rainbow-text {
+      font-size: 40px;
+      font-weight: bold;
+      text-align: center;
+      animation: rainbow 2s infinite, blink 1s infinite;
+    }
+
+    /* Hiệu ứng đổi màu 7 sắc cầu vồng */
+    @keyframes rainbow {
+      0%   { color: red; }
+      14%  { color: orange; }
+      28%  { color: yellow; }
+      42%  { color: green; }
+      57%  { color: blue; }
+      71%  { color: indigo; }
+      85%  { color: violet; }
+      100% { color: red; }
+    }
+
+    /* Hiệu ứng nhấp nháy */
+    @keyframes blink {
+      0%, 50%, 100% { opacity: 1; }
+      25%, 75%      { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <p class="rainbow-text">HÙNG ÊI MÀY CÓ Ở NHÀ KO TAO LÊN CHƠI</p>
+</body>
+</html>
